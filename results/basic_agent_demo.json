@@ -1,0 +1,181 @@
+{
+  "model_config": {
+    "project": "demo-qa-agent",
+    "name": "qwen-qa-demo",
+    "base_model": "Qwen/Qwen2.5-7B-Instruct",
+    "num_episodes": 12,
+    "batch_size": 3,
+    "learning_rate": 1e-05
+  },
+  "episode_rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "training_history": [
+    {
+      "avg_reward": 1.0,
+      "policy_loss": 0.1313413557454462,
+      "value_loss": 0.2580698860954251,
+      "kl_divergence": 0.037671287586747995,
+      "learning_rate": 1e-05
+    },
+    {
+      "avg_reward": 1.0,
+      "policy_loss": 0.42338288770453836,
+      "value_loss": 0.05250622838778947,
+      "kl_divergence": 0.09470356103825835,
+      "learning_rate": 1e-05
+    },
+    {
+      "avg_reward": 1.0,
+      "policy_loss": 0.41709299269290534,
+      "value_loss": 0.12128625765318667,
+      "kl_divergence": 0.0637339449429993,
+      "learning_rate": 1e-05
+    },
+    {
+      "avg_reward": 1.0,
+      "policy_loss": 0.42071341766177617,
+      "value_loss": 0.1282689443007744,
+      "kl_divergence": 0.08859797989190261,
+      "learning_rate": 1e-05
+    }
+  ],
+  "trajectories": [
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant.",
+          "timestamp": null
+        },
+        {
+          "role": "user",
+          "content": "What is 7 * 4?",
+          "timestamp": null
+        },
+        {
+          "role": "assistant",
+          "content": "7 * 4 = 28",
+          "timestamp": null
+        }
+      ],
+      "reward": 1.0,
+      "metadata": {
+        "episode_id": "episode_7",
+        "question_type": "qa"
+      },
+      "episode_id": "episode_7"
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant.",
+          "timestamp": null
+        },
+        {
+          "role": "user",
+          "content": "What is the capital of Japan?",
+          "timestamp": null
+        },
+        {
+          "role": "assistant",
+          "content": "The capital of Japan is Tokyo.",
+          "timestamp": null
+        }
+      ],
+      "reward": 1.0,
+      "metadata": {
+        "episode_id": "episode_8",
+        "question_type": "qa"
+      },
+      "episode_id": "episode_8"
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant.",
+          "timestamp": null
+        },
+        {
+          "role": "user",
+          "content": "What is the capital of France?",
+          "timestamp": null
+        },
+        {
+          "role": "assistant",
+          "content": "The capital of France is Paris.",
+          "timestamp": null
+        }
+      ],
+      "reward": 1.0,
+      "metadata": {
+        "episode_id": "episode_9",
+        "question_type": "qa"
+      },
+      "episode_id": "episode_9"
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant.",
+          "timestamp": null
+        },
+        {
+          "role": "user",
+          "content": "What is the capital of Japan?",
+          "timestamp": null
+        },
+        {
+          "role": "assistant",
+          "content": "The capital of Japan is Tokyo.",
+          "timestamp": null
+        }
+      ],
+      "reward": 1.0,
+      "metadata": {
+        "episode_id": "episode_10",
+        "question_type": "qa"
+      },
+      "episode_id": "episode_10"
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful AI assistant.",
+          "timestamp": null
+        },
+        {
+          "role": "user",
+          "content": "What is the capital of Japan?",
+          "timestamp": null
+        },
+        {
+          "role": "assistant",
+          "content": "The capital of Japan is Tokyo.",
+          "timestamp": null
+        }
+      ],
+      "reward": 1.0,
+      "metadata": {
+        "episode_id": "episode_11",
+        "question_type": "qa"
+      },
+      "episode_id": "episode_11"
+    }
+  ]
+}
